@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="Icon" type="image/jpg" href="image/swiggylogo.jpg">
+    <title>Swiggy Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   
+
+    <header class="logo-section" id="home">
+
+        <!-- Cart Icon -->
+        <div class="cart-icon" id="open-cart" style=" margin-top:3px;" >
+            🛒 Cart (<span id="cart-count">0</span>)
+        </div>
+      
+       <!-- Menu Button -->
+        <button id="menuBtn">☰ Menu</button>
+
+     <!-- Hidden Menu -->
+     <nav id="menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#" onclick="showSection('about')">About</a></li>
+            <li><a href="#" onclick="showSection('services')">Services</a></li>
+            <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+        </ul>
+     </nav>
+
+     <!-- Page Sections -->
+     <section id="home"></section>
+     <section id="about" style="display:none;"></section>
+     <section id="services" style="display:none;"></section>
+     <section id="contact" style="display:none;"></section>
+
+    <!--swiggy logo-->
+        <img src="image/Swiggy.jpg" class="logo" style="width: 200px; height: 100px;">
+
+        
+
+        <h1>Order food from your favourite restaurants</h1>
+    </header>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search for restaurants or dishes">
+    </div>
+
+    <h2 id="categories">Food Categories</h2>
+    <div class="categories">
+        <div class="category">
+            <a href="https://www.swiggy.com/search?query=pizza" target="_blank">
+            <img src="image/pizza.png">
+            <p>Pizza</p>
+            </a>
+        </div>
+        <div class="category">
+            <a href="https://www.swiggy.com/search?query=burger" target="_blank">
+            <img src="image/burger.png">
+            <p>Burgers</p>
+            </a>
+        </div>
+        <div class="category">
+             <a href="https://www.swiggy.com/search?query=desserts" target="_blank">
+            <img src="image/desserts.png">
+            <p>Desserts</p>
+            </a>
+        </div>
+        <div class="category">
+             <a href="https://www.swiggy.com/search?query=macaroni" target="_blank">
+            <img src="image/mecroni.png">
+            <p>Macaroni</p>
+            </a>
+        </div>
+        <div class="category">
+             <a href="https://www.swiggy.com/search?query=soft+drink" target="_blank">
+            <img src="image/Drink.png">
+            <p>Drinks</p>
+             </a>
+        </div>
+    </div>
+
+    <h2 id="menu-list">Menu</h2>
+    <div class="menu">
+
+        <div class="card">
+            <img src="image/paneer.png">
+            <h3>Paneer Tikka</h3>
+            <p>₹250</p>
+            <button class="btn add-cart" data-name="Paneer Tikka" data-price="250">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="image/biryani.png">
+            <h3>Chicken Biryani</h3>
+            <p>₹175</p>
+            <button class="btn add-cart" data-name="Chicken Biryani" data-price="175">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="image/noodles.png">
+            <h3>Noodles</h3>
+            <p>₹120</p>
+            <button class="btn add-cart" data-name="Noodles" data-price="120">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="image/pasta.png">
+            <h3>Pasta</h3>
+            <p>₹160</p>
+            <button class="btn add-cart" data-name="Pasta" data-price="160">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="image/choco.jpg">
+            <h3>Choco Cup</h3>
+            <p>₹180</p>
+            <button class="btn add-cart" data-name="Choco Cup" data-price="180">Add to Cart</button>
+        </div>
+
+    </div> 
+
+ <div id="cart-box" class="cart-box">
+        <h2>Your Cart</h2>
+
+        <ul id="cart-items"></ul>
+
+        <h3>Total: <span id="cart-total">₹0</span></h3>
+
+        <div style="display:flex; justify-content: space-between;">
+            <button id="close-cart" class="btn close-btn">Close</button>
+            <button id="buy-btn" class="btn Buy-btn">Buy</button>
+        </div>
+    </div>
+   
+<!--social-->
+    <div id="contact" style="padding:40px; text-align:center; background:#fffefe; color:rgb(0, 0, 0);">
+
+  <div class="social" >
+     <a href="https://www.instagram.com/swiggyindia?igsh=MXk5aWcyeTQyZGRx" target="_blank">
+       <img src="image/instagram.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.facebook.com/swiggy.in" target="_blank">
+        <img src="image/facebook.png" alt="Facebook">
+    </a>
+
+    <a href="https://youtube.com/@swiggyindia?si=vm5sWTrpO5BJHVp4" target="_blank">
+        <img src="image/youtube.png" alt="YouTube">
+    </a>
+
+    <a href="https://t.me/Swiggy_Ajio" target="_blank">
+        <img src="image/logo.png" alt="Telegram">
+    </a>
+</div>
+        <h2>Contact Us</h2>
+        <p>Thanks for visiting our Swiggy Clone!</p>
+    </div>
+
+     <div id="buy-popup" class="buy-popup">
+        <div class="popup-box">
+            <h2>🎉 Order Placed Successfully!</h2>
+            <p>Your delicious food is on the way.</p>
+            <button id="popup-ok" class="btn">OK</button>
+        </div>
+    </div>
+
+    <script src="server.js"></script>
+
+ 
+
+</body>
+
+</html>
